@@ -1,0 +1,6 @@
+{
+  "name": "M.S.V AI Agent",
+  "description": "M.S.V Science Exhibition AI Agent App with Q&A, Voice Assistant, Topic Suggestions, and Gemini AI integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
